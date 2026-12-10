@@ -1,0 +1,7 @@
+pair,side,days,parlays,avg_indep,avg_copula,hit_rate,gap_vs_indep_cents,gap_ci95,gap_vs_copula_cents,brier_indep,brier_copula,median_rho
+BTC/ETH,opposite,162,2736,0.2358,0.1322,0.1458,-9.0,"[np.float64(-10.83), np.float64(-7.18)]",1.36,0.10218,0.09292,0.885
+BTC/ETH,same,162,2736,0.2642,0.3678,0.3542,9.0,"[np.float64(7.18), np.float64(10.83)]",-1.36,0.18827,0.17901,0.885
+BTC/SPX,opposite,102,1836,0.2386,0.1851,0.2092,-2.95,"[np.float64(-6.21), np.float64(0.2)]",2.4,0.14652,0.14747,0.331
+BTC/SPX,same,102,1836,0.2614,0.3149,0.2908,2.95,"[np.float64(-0.2), np.float64(6.21)]",-2.4,0.17419,0.17514,0.331
+SPX/NDX,opposite,102,1836,0.2321,0.0871,0.0953,-13.67,"[np.float64(-15.95), np.float64(-11.32)]",0.82,0.09651,0.07732,0.952
+SPX/NDX,same,102,1836,0.2679,0.4129,0.4047,13.67,"[np.float64(11.32), np.float64(15.95)]",-0.82,0.23211,0.21293,0.952
